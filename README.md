@@ -2,7 +2,7 @@
 
 **Prince of Persia: The Warrior Within — Korean language pack for OpenJade**
 
-> **v1.0** · 한글화: **슬램백호**
+> **v1.0.1** · 한글화: **슬램백호**
 > 어색한 번역, 오역, 깨지는 글자를 발견하시면 [이슈](../../issues)로 알려 주세요.
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 ## 다운로드
 
-[**Releases**](../../releases/latest)에서 `PoPWW_Korean_OpenJade_v1.0.zip`을 받으세요.
+[**Releases**](../../releases/latest)에서 `PoPWW_Korean_OpenJade_v1.0.1.zip`을 받으세요.
 
 > 저장소 맨 위의 `INSTALL.bat`, `patcher/` 폴더는 원래 실행 파일용 **클래식판** 설치 프로그램입니다. OpenJade판은 반드시 Releases의 zip을 받으세요.
 
@@ -47,6 +47,7 @@
 |---|---|
 | **페르시아의 왕자: 전사의 길** PC판 | Steam판(영어)으로 확인했습니다. |
 | **PoP Mod Manager** (무료) | OpenJade 설치와 원작 버그 수정 모드를 한 번에 처리합니다. [GitHub](https://github.com/kaminoer/PoP-Mod-Manager/releases) |
+| **OpenJade 1.1.1** (1.0.0도 됨) | PoP Mod Manager가 받아서 설치해 줍니다. [GitHub](https://github.com/dekamaru/openjade) |
 | **4K 텍스처 팩** (선택, 무료) | Nexus Mods 계정(무료)이 있어야 받을 수 있습니다. [Nexus Mods](https://www.nexusmods.com/princeofpersiawarriorwithin/mods/38) |
 | Windows 10/11 64비트 | |
 
@@ -93,8 +94,8 @@
 
 3. **Add Warrior Within Essential Fixes**는 **켜 둔 채로** 둡니다. PMM 제작자가 만든 OpenJade용 원작 버그 수정 모음입니다.
    - 모래시계 방 영상 뒤 대사 음성이 나오지 않는 문제, 왕자의 치아, 도서관 하늘 배경, 까마귀 조련사의 비행 동작, 감옥 레버를 고칩니다.
-4. **Copy game & install OpenJade**를 누릅니다. 게임 데이터를 복사하고, GitHub에서 OpenJade 1.0.0을 받아 설치한 뒤 Essential Fixes까지 적용합니다(1~2분).
-5. 끝나면 이런 화면이 됩니다. 위쪽에 **Mods applied**, **OpenJade 1.0.0**, 목록에 **Warrior Within Essential Fixes — Applied**가 보이면 성공입니다.
+4. **Copy game & install OpenJade**를 누릅니다. 게임 데이터를 복사하고, GitHub에서 최신 OpenJade를 받아 설치한 뒤 Essential Fixes까지 적용합니다(1~2분).
+5. 끝나면 이런 화면이 됩니다. 위쪽에 **Mods applied**, **OpenJade 1.1.1**(그때의 최신 버전), 목록에 **Warrior Within Essential Fixes — Applied**가 보이면 성공입니다.
 
    <p align="center"><img src="docs/images/pmm_openjade_page.jpg" width="90%" alt="OpenJade 설치가 끝난 PMM 화면"></p>
 
@@ -111,7 +112,7 @@
 
 ### 6단계. 한국어 팩 설치
 
-1. [Releases](../../releases/latest)에서 받은 `PoPWW_Korean_OpenJade_v1.0.zip`을 **아무 곳에나** 풉니다.
+1. [Releases](../../releases/latest)에서 받은 `PoPWW_Korean_OpenJade_v1.0.1.zip`을 **아무 곳에나** 풉니다.
    - OpenJade 폴더 안에 풀어도 됩니다. 그러면 설치 프로그램이 그 폴더를 바로 씁니다.
 2. 게임이 꺼진 상태에서 **`INSTALL.bat`**을 실행합니다.
    - OpenJade 폴더를 자동으로 찾습니다(Steam 라이브러리, PMM 설정). 여러 곳에서 찾으면 번호를 고르고, 못 찾으면 폴더를 고르는 창이 뜹니다.
@@ -138,7 +139,7 @@ Steam의 **[플레이]** 버튼은 원래 게임을 실행합니다. Steam에서
 
 1. 로고 영상 뒤 프로필을 고르거나 새로 만들면 메인 메뉴가 **한국어**로 나옵니다.
 2. **설정 → 그래픽**에서 해상도와 전체 화면을 맞추세요. OpenJade 전용 그래픽 설정은 **설정 → OpenJade → 그래픽**에 있습니다.
-3. **설정 → OpenJade → 언어**에서 자막과 글자 크기를 취향에 맞게 조절합니다.
+3. **설정 → OpenJade → 언어**에서 자막과 글자 크기를 취향에 맞게 조절합니다. 텍스트 언어는 `Korean`입니다(OpenJade 1.1부터 언어 이름은 영어로 씁니다).
 
 <p align="center">
   <img src="docs/images/language.jpg" width="49%" alt="설정 → OpenJade → 언어">
@@ -184,14 +185,20 @@ Steam의 **[플레이]** 버튼은 원래 게임을 실행합니다. Steam에서
 <details>
 <summary><b>한국어가 아니라 영어로 나와요</b></summary>
 
-- 메인 메뉴의 **설정 → OpenJade → 언어 → 텍스트 언어**를 **한국어**로 바꾸세요.
+- 메인 메뉴의 **설정 → OpenJade → 언어 → 텍스트 언어**를 **Korean**으로 바꾸세요.
 - 목록에 한국어가 없다면 `INSTALL.bat`을 다시 실행하세요(OpenJade 업데이트 뒤 등).
 </details>
 
 <details>
 <summary><b>영문과 한글 글꼴이 섞여 보이거나 한글이 어색한 글꼴로 나와요</b></summary>
 
-`settings.ini`에 `[fonts.한국어]` 절이 빠진 경우입니다. `INSTALL.bat`을 다시 실행하면 넣어 줍니다.
+`settings.ini`에 `[fonts.Korean]` 절이 빠진 경우입니다. `INSTALL.bat`을 다시 실행하면 넣어 줍니다.
+</details>
+
+<details>
+<summary><b>언어 목록의 한국어 이름이 <code>í•œêµ­ì–´</code>처럼 깨져 보여요</b></summary>
+
+OpenJade 1.1 이상에 v1.0 한국어 팩(폴더 이름 `한국어`)을 쓰는 경우입니다. OpenJade 1.1부터는 언어 폴더 이름을 영어로 써야 합니다. 게임을 끈 상태에서 v1.0.1 이상의 `INSTALL.bat`을 실행하면 폴더를 `Korean`으로 옮기고 `settings.ini`도 맞춰 줍니다.
 </details>
 
 <details>
@@ -216,16 +223,17 @@ Steam의 **[플레이]** 버튼은 원래 게임을 실행합니다. Steam에서
 
 ## 업데이트와 제거
 
-- **한국어 팩 새 버전** — 새 zip을 받아 새 `INSTALL.bat`만 실행하면 됩니다. 이전 버전 위에 그대로 설치됩니다.
-- **OpenJade 새 버전** — PMM의 OpenJade 화면에서 업데이트할 수 있습니다. 업데이트 뒤 한국어가 안 나오면 `INSTALL.bat`을 다시 실행하세요. 이 팩은 OpenJade 1.0.0에 맞춰 만들었습니다. 새 버전에서 새로 생긴 문장은 영어로 나오거나 자막이 나오지 않을 수 있습니다.
+- **한국어 팩 새 버전** — 새 zip을 받아 새 `INSTALL.bat`만 실행하면 됩니다. 이전 버전 위에 그대로 설치됩니다. v1.0에서 올리면 폴더 이름(`한국어` → `Korean`)과 `settings.ini`도 알아서 옮깁니다.
+- **OpenJade 새 버전** — PMM의 OpenJade 화면에서 업데이트할 수 있습니다. 업데이트 뒤 한국어가 안 나오면 `INSTALL.bat`을 다시 실행하세요. 이 팩은 OpenJade 1.1.1에 맞춰 만들었고 1.0.0에서도 됩니다. 더 새 버전에서 새로 생긴 문장은 영어로 나오거나 자막이 나오지 않을 수 있습니다.
 - **제거** — `UNINSTALL.bat`을 실행하면 한국어 팩을 지우고 `settings.ini`를 설치 전 언어로 되돌립니다. OpenJade 자체를 지우려면 PMM에서 연결을 끊은 뒤 OpenJade 폴더를 지우면 됩니다(세이브 백업 잊지 마세요).
 
 ## 설치 프로그램이 하는 일
 
 설치 프로그램은 Windows 기본 PowerShell 스크립트(`patcher\OjKoPatch.ps1`)라 메모장으로 열어 볼 수 있습니다.
 
-- OpenJade 폴더의 `Languages\한국어`에 한국어 팩(글자·자막 파일과 Pretendard 글꼴)을 복사합니다.
-- `settings.ini`의 `[game] text_language`를 `Languages/한국어`로 바꾸고, 한글 글꼴을 쓰는 `[fonts.한국어]` 절을 넣습니다. 다른 설정은 바꾸지 않습니다.
+- OpenJade 폴더의 `Languages\Korean`에 한국어 팩(글자·자막 파일과 Pretendard 글꼴)을 복사합니다.
+- v1.0이 쓰던 `Languages\한국어` 폴더가 있으면 `Languages\Korean`으로 옮기고, `settings.ini`의 이름도 바꿉니다.
+- `settings.ini`의 `[game] text_language`를 `Languages/Korean`으로 바꾸고, 한글 글꼴을 쓰는 `[fonts.Korean]` 절을 넣습니다. 다른 설정은 바꾸지 않습니다.
 - Steam 실행용 `launch_openjade.bat`을 OpenJade 폴더에 넣습니다(같은 이름의 다른 파일이 있으면 그대로 둡니다).
 - 게임 파일(`prince.bf` 등)은 건드리지 않습니다.
 - 바꾼 내용은 `KoPack_state.json`에, 진행 기록은 `KoPack_log.txt`에 남기고, `UNINSTALL.bat`이 이것으로 되돌립니다.
@@ -234,14 +242,14 @@ Steam의 **[플레이]** 버튼은 원래 게임을 실행합니다. Steam에서
 <summary><b>직접 설치하려면 (설치 프로그램 없이)</b></summary>
 
 1. OpenJade를 한 번 실행했다가 끕니다(`settings.ini`가 생깁니다).
-2. OpenJade 폴더에 `Languages\한국어` 폴더를 만들고, zip의 `patcher\pack` 안의 내용을 모두 복사합니다.
+2. OpenJade 폴더에 `Languages\Korean` 폴더를 만들고, zip의 `patcher\pack` 안의 내용을 모두 복사합니다.
 3. `settings.ini`를 메모장으로 열어 `[game]` 절의 `text_language`를 이렇게 바꿉니다.
    ```ini
-   text_language = Languages/한국어
+   text_language = Languages/Korean
    ```
 4. 파일 끝에 아래 내용을 붙여 넣고 **UTF-8**로 저장합니다.
    ```ini
-   [fonts.한국어]
+   [fonts.Korean]
    menu = Pretendard-SemiBold.otf
    menu_size = 1.0
    tutorial = Pretendard-Regular.otf
@@ -259,6 +267,11 @@ OpenJade 없이 **원래 실행 파일**(`POP2.EXE`)로 하는 한글 패치는 
 - 앞으로의 업데이트는 OpenJade판을 중심으로 합니다.
 
 ## 바뀐 내용
+
+**v1.0.1 — OpenJade 1.1.1 대응**
+- 언어 폴더 이름을 `한국어` → `Korean`으로. OpenJade 1.1부터 언어 폴더는 영어 이름이어야 하고, 한글 이름은 설정 → 언어 화면에서 글자가 깨져 보임. 이전 버전 위에 설치하면 폴더와 `settings.ini`를 알아서 옮김
+- OpenJade 1.1에 새로 생긴 커스텀 맵 화면의 문장 번역
+- 번역은 v1.0과 같음
 
 **v1.0 — OpenJade판 첫 공개**
 - 클래식판(v0.9.5)의 검수를 마친 번역을 OpenJade 언어 팩으로 옮겼습니다.
